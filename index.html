@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PC Assembly Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>PC Assembly Simulator</h1>
+</header>
+
+<main>
+    <section class="workspace">
+        <div class="case">
+            <h2>Computer Case</h2>
+            <p id="status">Status: Waiting for components...</p>
+        </div>
+
+        <div class="components">
+            <h2>Components</h2>
+            <button onclick="addPart('Motherboard')">Add Motherboard</button>
+            <button onclick="addPart('CPU')">Add CPU</button>
+            <button onclick="addPart('RAM')">Add RAM</button>
+            <button onclick="addPart('GPU')">Add Graphics Card</button>
+            <button onclick="addPart('Storage')">Add Storage</button>
+            <button onclick="addPart('Power Supply')">Add Power Supply</button>
+        </div>
+    </section>
+
+    <section class="screen">
+        <h2>Monitor</h2>
+        <div id="screenOutput">No Signal...</div>
+    </section>
+
+    <section class="manual">
+        <h2>Troubleshooting Manual</h2>
+        <ul>
+            <li>No Power → Check Power Supply cables</li>
+            <li>No Display → Check GPU & RAM</li>
+            <li>Beeping Sound → RAM not installed correctly</li>
+        </ul>
+    </section>
+
+    <section class="large-image">
+        <h2>Step-by-Step Illustrated Guide</h2>
+        <img src="assembly_guide.png" alt="PC Assembly Guide" style="width:100%;max-width:800px;">
+    </section>
+</main>
+
+<footer>
+    <p>Created by Hamza Shaker</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
